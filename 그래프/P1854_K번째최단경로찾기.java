@@ -14,7 +14,7 @@ public class P1854_K번째최단경로찾기 {
     M = Integer.parseInt(st.nextToken());
     K = Integer.parseInt(st.nextToken());
     PriorityQueue<Integer>[] distQueue = new PriorityQueue[N + 1];
-    Comparator<Integer> cp = new Comparator<Integer>() { // 오름차순으로 정렬 기준 설정
+    Comparator<Integer> cp = new Comparator<Integer>() { // 내림차순으로 정렬 기준 설정
       @Override
       public int compare(Integer o1, Integer o2) {
         return o1 < o2 ? 1 : -1;
